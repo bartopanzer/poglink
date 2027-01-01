@@ -1,38 +1,69 @@
-# PogLink
+🐸 PogLink
+PogLink is a userscript for Twitch and Kick: stream links, quality player, full or partial VOD downloads, download queue, favorites and chat logs. All in one panel, right under the chat. 🎮
 
-Userscript for **Twitch** and **Kick** (Tampermonkey / Violentmonkey, Chrome and Firefox). Version **0.0.1 (beta)**.
+Useful for viewers, clippers and streamers who want their VODs and favorite channels one click away.
 
-> Runs **locally** in your browser. Your data, favorites and tokens stay on your device and are sent only to Twitch or Kick. Keeping them safe is your responsibility.
+✨ Features
+🔗 Linked to: the channel you are on, with Play, Download and Copy link. 🔴 Red bar when it is live.
 
-Presentation page: https://bartopanzer.github.io/poglink/
+▶️ Player: watch lives and VODs at the quality you choose.
 
-## Install
+⬇️ VOD download: full or partial (from / to, h:mm:ss). TS recommended, MP4 experimental.
 
-1. Install Tampermonkey or Violentmonkey.
-2. Open the raw script and confirm the install: https://raw.githubusercontent.com/bartopanzer/poglink/main/poglink.user.js
-3. Open a Twitch or Kick channel and click the PogLink icon (next to Drops on Twitch, next to the Kicks counter on Kick).
+🏷️ Clear file names: channel_vodid_date_time_PART_from_to_title.ts or ..._FULL_length_....
 
-Private/incognito windows: allow your userscript manager there in the browser's extension settings. Data saved in a private window is separate and you must log in again.
+📋 Download queue: runs in the background from any Twitch or Kick tab.
 
-## Features
+⭐ Favorites and 🙈 Unlisted (hidden favorites), with per-channel automations.
 
-- **Stream link**: copy the video's web address (technical name: HLS) for VLC or other players.
-- **Watch or record**: open a live in a new tab, or record it in a background tab that keeps recording when muted and saves automatically when the stream ends.
-- **VODs**: download the whole VOD or a range, choose the quality, or add it to an automatic download queue.
-- **Favorites** for Twitch and Kick at the same time, with optional auto-download of new VODs and auto-record when a streamer goes live (a page of that platform must be open).
-- **Chat logs** (txt, json, csv): Twitch only, experimental.
-- **Settings as a tree**: shared settings, plus separate settings per platform if you enable them. Theme preview, pinnable and resizable panel, download folder (Chrome/Edge), backup and restore.
-- **Login**: use your own session, a custom token or no login, chosen from menus.
-- **Languages**: English, Italiano, Russian, Deutsch, Francais, Korean, Espanol, Portugues, Japanese, Chinese (long texts may stay in English).
+🗂️ Open tabs: channels open in your other Twitch or Kick tabs, ready to play or download.
 
-## Limits and honesty
+🔀 Cross-platform: start a Kick download from a Twitch tab (or vice versa), it runs in that platform's tab.
 
-- Beta: not tested in every browser. Kick works through the site's internal data, which can change.
-- PogLink does not remove ads and does not unlock subscriber-only or restricted content. With your own login, content opens only if your account already has access.
-- Recording with a manually chosen file can leave an incomplete or unreadable file if the tab or browser closes early.
-- Automatic downloads and recordings can fail and fill memory and disk.
-- Not affiliated with Twitch or Kick.
+🔒 Multi-tab safe: queue and automations run in one tab only, no duplicates.
 
-## License
+💬 Chat logs in TXT, JSON or CSV.
 
-MIT, see [LICENSE](LICENSE).
+🎨 Separate settings for Twitch and Kick, themes, 🇬🇧 English and 🇮🇹 Italian interface.
+
+🚀 Installation
+🧩 Install a userscript manager such as Tampermonkey.
+
+📦 Open poglink.user.js and confirm the installation.
+
+✅ On the first download, when Tampermonkey asks to reach another domain, choose Always allow all domains. Video segments come from changing CDN domains, so this avoids the prompt.
+
+🎯 Usage
+📺 Open a channel or a VOD on Twitch or Kick.
+
+🐸 Click the PogLink icon under the chat (next to Drops on Twitch, next to Kicks on Kick).
+
+📍 Not logged in, banned or icon covered? It moves to the top right of the player automatically.
+
+Menu	What it does
+🔗 Linked to	Current channel: Play, Download, Copy link
+🟣 Twitch / 🟢 Kick	Favorites, Unlisted, Playback, Customization, platform settings
+🗂️ Open tabs	Channels open in your other tabs
+⬇️ VOD Download	Download queue
+⚙️ Settings	Shared defaults, backup, language
+ℹ️ Info	Version and guide
+⚠️ Limits
+🖥️ Works only while a Twitch or Kick tab is open.
+
+📁 Browsers do not let scripts open folders: press Ctrl+J after a download.
+
+🚫 Sub-only and private content is not bypassed.
+
+Not an official product and not affiliated with Twitch or Kick.
+
+🐞 Bug reports
+Open an issue with browser, platform (Twitch / Kick) and what happened.
+
+⭐ Support
+Like it? Give the repository a star on GitHub. It helps other people find the script. 💚
+
+🙏 Credits
+Written by Bartopanzer. Uses hls.js and mux.js (Apache-2.0).
+
+📄 License
+MIT
