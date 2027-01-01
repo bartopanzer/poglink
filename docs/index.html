@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>PogLink - Twitch and Kick userscript</title>
+<meta name='description' content='PogLink: userscript for Twitch and Kick. Stream links, VOD download queue, background live recording, favorites. Runs locally.'>
+<style>
+:root{--g:#00ff41;--bg:#000;--card:#050d05;--line:#0b240b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--g);font:16px/1.6 ui-monospace,Consolas,Menlo,monospace}
+a{color:var(--g)}main{max-width:980px;margin:0 auto;padding:24px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;padding:32px 0}
+.hero img{width:100%;border-radius:12px;border:1px solid var(--g);box-shadow:0 0 28px #00ff4166}
+h1{font-size:44px;margin:0 0 8px}h2{margin:40px 0 12px;border-left:4px solid var(--g);padding-left:10px}
+.tag{color:#7dff9a}.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border:1px solid var(--g);border-radius:8px;text-decoration:none;color:#000;background:var(--g);font-weight:700}
+.btn.alt{background:none;color:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card b{display:block;margin-bottom:4px}.tw{border-left:5px solid #351F65}.kk{border-left:5px solid #53FC18}
+footer{margin:48px 0 24px;color:#7dff9a;font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<main>
+<section class='hero'>
+<div>
+<h1>PogLink</h1>
+<p class='tag'>One userscript for Twitch and Kick. Stream links, VOD downloads, background recording. Local, in your browser.</p>
+<a class='btn' href='https://raw.githubusercontent.com/bartopanzer/poglink/main/poglink.user.js'>Install (Tampermonkey / Violentmonkey)</a>
+<a class='btn alt' href='https://github.com/bartopanzer/poglink'>GitHub</a>
+<p>Version 0.0.1 (beta) - MIT license.</p>
+</div>
+<img src='../peepo.jpg' onerror="this.style.display='none'" alt='PogLink mascot'>
+</section>
+<h2>What it does</h2>
+<div class='grid'>
+<div class='card'><b>Stream link</b>Copy the video's web address (HLS) and open it in VLC or another player.</div>
+<div class='card'><b>Watch or record</b>Open a live in a new tab, or record it in a background tab that saves by itself when the stream ends.</div>
+<div class='card'><b>VOD downloads</b>Whole VOD or a range, quality choice, and an automatic download queue.</div>
+<div class='card tw'><b>Twitch</b>Clickable icon next to Drops, favorites, auto-download, auto-record, chat logs (experimental).</div>
+<div class='card kk'><b>Kick</b>Clickable icon next to the Kicks counter, favorites, VOD and live links (uses the site's internal data).</div>
+<div class='card'><b>Settings tree</b>Shared settings plus separate ones for each platform. Theme preview, backup and restore.</div>
+</div>
+<h2>How to start</h2>
+<div class='grid'>
+<div class='card'><b>1. Install</b>Add Tampermonkey or Violentmonkey, then open the install button above.</div>
+<div class='card'><b>2. Open a channel</b>Go to Twitch or Kick and click the PogLink icon.</div>
+<div class='card'><b>3. Pick an action</b>Copy the stream link, watch, record, or add a VOD to the queue.</div>
+</div>
+<h2>Privacy and limits</h2>
+<div class='card'>PogLink runs locally: your data and tokens stay on your device and go only to Twitch or Kick. Keeping them safe is your responsibility. It does not remove ads and does not unlock subscriber-only or restricted content. Beta software: automatic downloads and recordings can fail and fill memory and disk. Not affiliated with Twitch or Kick.</div>
+<footer>Made by <a href='https://github.com/bartopanzer'>Bartopanzer</a> - 8 languages - Matrix OLED theme</footer>
+</main>
+</body>
+</html>
