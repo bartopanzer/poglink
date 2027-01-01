@@ -33,16 +33,6 @@ Private/incognito windows: allow your userscript manager there in the browser's 
 - Automatic downloads and recordings can fail and fill memory and disk.
 - Not affiliated with Twitch or Kick.
 
-## Italiano
-
-Userscript per **Twitch** e **Kick** (Tampermonkey / Violentmonkey). Funziona in locale nel browser: dati e token restano sul tuo dispositivo e vanno solo a Twitch o Kick; la loro custodia e responsabilita di chi lo usa.
-
-- Installa Tampermonkey o Violentmonkey, poi apri il file grezzo `poglink.user.js` e conferma.
-- Link del flusso, guarda in una nuova tab o registra in una tab in background, download dei VOD (interi o parti) con coda automatica.
-- Preferiti di Twitch e Kick insieme, download automatico dei nuovi VOD e registrazione automatica quando vanno in live.
-- Impostazioni ad albero, impostazioni separate per piattaforma, anteprima dei temi, backup e ripristino.
-- Non rimuove pubblicita e non sblocca contenuti riservati agli iscritti.
-
 ## License
 
 MIT, see [LICENSE](LICENSE).
